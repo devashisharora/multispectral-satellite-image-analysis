@@ -2,7 +2,7 @@
 
 A Python-based remote sensing project using Sentinel-2 multispectral satellite imagery to analyse land surface features through spectral indices and image processing.
 
-![Project Results](Images/PLOT.png)
+![Project Results](Images/ALL.png)
 
 ## Overview
 
