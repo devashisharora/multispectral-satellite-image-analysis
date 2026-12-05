@@ -57,7 +57,7 @@ The project generates:
 - NDVI, NDWI and NDBI maps
 - Vegetation, water and built-up candidate masks
 
-**Download all processed outputs:** [Google Drive – Project Outputs](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
+**Download all processed outputs:** [Google Drive – Project Outputs](https://drive.google.com/drive/folders/1c19ssQ1XtUsIRTMFA_H6WEjf2QthLMqC?usp=sharing)
 
 ## Limitations & Future Scope
 
