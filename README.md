@@ -1,18 +1,18 @@
 # Multispectral Satellite Image Analysis and Feature Extraction
 
-A Python-based remote sensing project using Sentinel-2 multispectral satellite imagery to analyse land surface features through spectral indices and image processing.
+A Python-based remote sensing project using Sentinel-2 multispectral satellite imagery to analyse land surface features across the **Indore region, Madhya Pradesh, India**, through spectral indices and image processing techniques.
 
 ![Project Results](Images/ALL.png)
 
 ## Overview
 
-The project uses Sentinel-2 imagery to identify and analyse:
+This project uses Sentinel-2 multispectral imagery to identify and analyse land surface features across the Indore region, including:
 
 - Vegetation
 - Water bodies
 - Potential built-up areas
 
-It combines multispectral data processing, spectral analysis and computer vision techniques.
+It combines multispectral data processing, spectral analysis, and computer vision techniques for satellite-based land surface analysis.
 
 ## Technologies Used
 
@@ -21,50 +21,59 @@ Python | NumPy | Rasterio | OpenCV | Matplotlib | Jupyter Notebook
 ## Dataset
 
 - **Satellite:** Sentinel-2
+- **Study Area:** Indore region, Madhya Pradesh, India
 - **Source:** [Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu/)
-- **Bands:** B02, B03, B04, B8A and B11
-- **Resolution:** 20 metres
+- **Bands:** B02 (Blue), B03 (Green), B04 (Red), B8A (NIR), B11 (SWIR)
+- **Spatial Resolution:** 20 metres
 
 ## Methodology
 
-**1. Image Processing**
-- Load and process Sentinel-2 spectral bands.
-- Generate true-colour and false-colour composites.
+### 1. Image Processing
 
-**2. Spectral Index Calculation**
+- Loaded and processed Sentinel-2 multispectral bands.
+- Generated true-colour and false-colour composites.
 
-- **NDVI:** Vegetation analysis  
+### 2. Spectral Index Calculation
+
+Calculated three spectral indices for land surface feature analysis:
+
+- **NDVI – Normalized Difference Vegetation Index:** Vegetation analysis
+
   `(B8A - B04) / (B8A + B04)`
 
-- **NDWI:** Water feature identification  
+- **NDWI – Normalized Difference Water Index:** Water feature identification
+
   `(B03 - B8A) / (B03 + B8A)`
 
-- **NDBI:** Potential built-up area identification  
+- **NDBI – Normalized Difference Built-up Index:** Potential built-up area identification
+
   `(B11 - B8A) / (B11 + B8A)`
 
-**3. Feature Extraction**
+### 3. Feature Extraction
 
-Apply threshold-based classification to generate vegetation, water and built-up candidate masks.
+Applied threshold-based classification to generate vegetation, water, and potential built-up area masks.
 
-**4. Image Processing**
+### 4. Morphological Processing
 
-Use OpenCV morphological opening to reduce isolated pixels and clean extracted masks.
+Used OpenCV morphological opening to reduce isolated pixels and clean the extracted feature masks.
 
 ## Results
 
-The project generates:
-- True-colour and false-colour composites
-- NDVI, NDWI and NDBI maps
-- Vegetation, water and built-up candidate masks
+The project generates the following outputs:
 
-**Download all processed outputs:** [Google Drive – Project Outputs](https://drive.google.com/drive/folders/1c19ssQ1XtUsIRTMFA_H6WEjf2QthLMqC?usp=sharing)
+- True-colour and false-colour satellite composites
+- NDVI, NDWI, and NDBI spectral index maps
+- Vegetation, water, and potential built-up area masks
 
-## Limitations & Future Scope
+**Download processed outputs:** [Google Drive – Project Outputs](https://drive.google.com/drive/folders/1c19ssQ1XtUsIRTMFA_H6WEjf2QthLMqC?usp=sharing)
 
-- Current extraction uses fixed spectral thresholds.
-- Cloud and shadow masking is not yet implemented.
-- Future improvements include machine learning-based classification, land-cover mapping and multi-temporal analysis.
+## Limitations and Future Scope
+
+- Current feature extraction relies on fixed spectral thresholds.
+- Cloud and shadow masking has not yet been implemented.
+- Future improvements include machine learning-based classification, land-cover mapping, and multi-temporal satellite image analysis.
 
 ## Author
 
-Devashish Arora
+**Devashish Arora**  
+[GitHub](https://github.com/devashisharora)
